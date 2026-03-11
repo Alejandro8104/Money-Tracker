@@ -18,7 +18,7 @@ class _ModalBottomInfoState extends State<ModalBottomInfo> {
   int? position = 0;
 
   Transaction newTransaction = Transaction(
-    type: TransactionType.Income,
+    type: TransactionType.income,
     description: "Sin descripcion",
     amount: 0.0,
   );
@@ -38,9 +38,9 @@ class _ModalBottomInfoState extends State<ModalBottomInfo> {
     );
 
     return Padding(
-      padding: EdgeInsetsGeometry.symmetric(horizontal: 12),
+      padding: EdgeInsetsGeometry.only(left: 12, right: 12),
       child: Column(
-        spacing: 20,
+        spacing: 15,
         children: [
           Container(
             width: 50,
@@ -61,8 +61,8 @@ class _ModalBottomInfoState extends State<ModalBottomInfo> {
             groupValue: position,
             onValueChanged: (value) {
               newTransaction.type = value == 0
-                  ? TransactionType.Income
-                  : TransactionType.Expense;
+                  ? TransactionType.income
+                  : TransactionType.expense;
               setState(() {
                 position = value;
               });

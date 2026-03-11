@@ -10,9 +10,6 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _MyWidgetState extends State<HomeScreen> {
-  double incomes = 1000.0;
-  double expenses = 500.0;
-
   @override
   Widget build(BuildContext context) {
     return SafeArea(

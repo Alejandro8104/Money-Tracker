@@ -17,8 +17,8 @@ ListTile infoListItem(
   if (transaction.amount == 0) {
     icono = Icons.remove_circle;
     color = Colors.black;
-    transaction.type = TransactionType.Invariable;
-  } else if (transaction.type == TransactionType.Income) {
+    transaction.type = TransactionType.invariable;
+  } else if (transaction.type == TransactionType.income) {
     icono = Icons.arrow_circle_up;
     color = AppColors.positive;
   } else {

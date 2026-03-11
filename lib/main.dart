@@ -22,17 +22,27 @@ class MainApp extends StatelessWidget {
           builder: (context) {
             return Scaffold(
               body: HomeScreen(),
-              floatingActionButton: FloatingActionButton(
-                onPressed: () {
-                  showModalBottomSheet(
-                    context: context,
-                    builder: (context) {
-                      return ModalBottomInfo();
-                    },
-                  );
-                },
-                backgroundColor: AppColors.primaryColor,
-                child: Icon(Icons.add, color: Colors.white),
+              floatingActionButtonLocation:
+                  FloatingActionButtonLocation.centerFloat,
+              floatingActionButton: SizedBox(
+                width: 120,
+                child: FloatingActionButton(
+                  onPressed: () {
+                    showModalBottomSheet(
+                      context: context,
+                      useSafeArea: true,
+                      builder: (context) {
+                        return ModalBottomInfo();
+                      },
+                    );
+                  },
+                  tooltip: "Add transaction",
+                  backgroundColor: AppColors.primaryColor,
+                  child: Icon(
+                    Icons.add,
+                    color: Colors.white,
+                  ),
+                ),
               ),
             );
           },

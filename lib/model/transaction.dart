@@ -10,5 +10,4 @@ class Transaction {
   });
 }
 
-// ignore: constant_identifier_names
-enum TransactionType { Income, Expense, Invariable }
+enum TransactionType { income, expense, invariable }

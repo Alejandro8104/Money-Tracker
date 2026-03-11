@@ -18,13 +18,16 @@ class _HomeBottomState extends State<HomeBottom> {
       context,
     );
     final transactions = provider.getTransactions();
+    provider.loadTransactions();
 
-    return ListView.builder(
-      itemCount: transactions.length,
-      itemBuilder: (context, index) {
-        return infoListItem(transactions[index], context);
-      },
-      shrinkWrap: true,
+    return Expanded(
+      child: ListView.builder(
+        itemCount: transactions.length,
+        itemBuilder: (context, index) {
+          return infoListItem(transactions[index], context);
+        },
+        shrinkWrap: true,
+      ),
     );
   }
 }
